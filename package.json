@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node init && node practice-app.js",
-    "dev": "node init && nodemon practice-app.js"
+    "start": "node initiate && node practice-app.js",
+    "dev": "node initiate && nodemon practice-app.js"
   },
   "keywords": [],
   "author": "",
